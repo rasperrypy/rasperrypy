@@ -1,114 +1,129 @@
-&#x20;\<div align="center">
+ <div align="center">
 
 # rasperrypy
 
-### Software Developer · Open Source Enthusiast · Builder
+### Software Developer · Open Source Enthusiast · Another VibeCoder ig
 
-*Turning ideas into software, one project at a time.*
+*Turning ideas into software, too much projects at the time.*
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-rasperrypy-181717?style=for-the-badge&logo=github)](https://github.com/rasperrypy)
+[![Profile Views](https://komarev.com/ghpvc/?username=rasperrypy&style=for-the-badge&color=6366f1)](https://github.com/rasperrypy)
+
+</div>
 
 ---
 
 ## `$ whoami`
 
-Developer passionate about software engineering, systems programming and creative experimentation.
+I'm a developer passionate about building software, experimenting with new technologies, and turning ambitious ideas into functional products for everyone (and full of slop, that's my thing).
 
-- Building software from scratch.
-- Exploring new technologies and architectures.
-- Turning ideas into real-world projects.
-- Always experimenting with something new.
+I enjoy working across different areas of software development, from low-level systems and game modding to desktop applications, automation, and AI-powered tools.
 
-**Currently:** Building tools, exploring Rust and developing software.
+- Building projects from scratch, from architecture to implementation.
+- Exploring systems programming, performance, and software engineering.
+- Developing tools that solve real problems (sometimes).
+- Constantly learning, breaking things (thats not my fault, thats deepseek fault), and building better solutions.
+
+**My philosophy:** Hey FreeBuff, make no mistakes.
 
 ## `$ ls ~/projects`
 
-### 🚀 Featured Projects
+### 🚀 Featured Projects :3
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-\<h3>🔷 Xenon\</h3>
+<h3>🛦 Xenon</h3>
 
 **A modding ecosystem for Nuclear Option.**
 
-Desktop tools, mod management, patching and a 3D workshop.
+A complete modding framework featuring a desktop editor, game scanner, patcher, loader, and 3D workshop.
 
-`C#` ` .NET 8` `Modding`
+- C# / .NET 8
+- Modular architecture
+- Desktop tooling
+- Game modding
 
 [View repository →](https://github.com/rasperrypy/Xenon)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-\<h3>⚙️ Aether-Rust\</h3>
+<h3>🌐︎ Aether Rust</h3>
 
 **A Minecraft server written in Rust.**
 
-Exploring performance, low-level systems and server architecture.
+An experimental project exploring high-performance server architecture and systems programming.
 
-`Rust` `Systems` `Minecraft`
+- Rust
+- Performance-oriented development
+- Minecraft server architecture
+- Experimental engineering
+- Huh yeah..
 
 [View repository →](https://github.com/rasperrypy/Aether-Rust)
 
-\</td>
-\</tr>
-\</table>
+</td>
+</tr>
+</table>
 
-### 🧪 Exploring
+### 🧪 Other things I work on
 
-- 🎮 Game Development & Modding
-- 🤖 AI & Autonomous Agents
-- 🛠️ Developer Tools & Desktop Apps
-- 🖥️ Linux & Self-hosted Infrastructure
+- **Minecraft Modding** — Custom mods, mechanics, rendering, and game extensions.
+- **Developer Tools** — Desktop applications, utilities, and automation.
+- **AI & Automation** — Local AI, coding agents, and intelligent workflows.
+- **Game Development** — Roblox experiences, gameplay systems, and custom tooling.
+- **Infrastructure** — Linux environments, self-hosting, and server management.
 
 ## `$ cat tech-stack.txt`
 
-\<div align="center">
+<div align="center">
 
 ### Languages
 
-
+[![Languages](https://skillicons.dev/icons?i=cs,rust,java,python,ts,js,lua,cpp)](https://skillicons.dev)
 
 ### Frameworks & Tools
 
+[![Tools](https://skillicons.dev/icons?i=dotnet,neovim,vscode,git,github,docker,linux,arch)](https://skillicons.dev)
 
+### Other Technologies
 
-### Environment
+[![Other](https://skillicons.dev/icons?i=robloxstudio,gradle,cmake,bash,html,css)](https://skillicons.dev)
 
-
-
-\</div>
+</div>
 
 ## `$ git status`
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=rasperrypy&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8b9cff&icon_color=8b9cff&text_color=c9d1d9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=rasperrypy\&show_icons=true\&hide_border=true\&theme=tokyonight\&bg_color=0d1117\&title_color=8b9cff\&icon_color=8b9cff\&text_color=c9d1d9\&rank_icon=github)" />
+<br/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rasperrypy&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117&title_color=8b9cff&text_color=c9d1d9&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=rasperrypy\&layout=compact\&hide_border=true\&theme=tokyonight\&bg_color=0d1117\&title_color=8b9cff\&text_color=c9d1d9\&langs_count=8)" />
+<img width="70%" src="https://streak-stats.demolab.com?user=rasperrypy&theme=tokyonight&hide_border=true&background=0d1117&ring=8b9cff&fire=8b9cff&currStreakLabel=8b9cff" />
 
-\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=rasperrypy&theme=tokyonight&hide_border=true&background=0d1117&ring=8b9cff&fire=8b9cff&currStreakLabel=8b9cff](https://streak-stats.demolab.com?user=rasperrypy\&theme=tokyonight\&hide_border=true\&background=0d1117\&ring=8b9cff\&fire=8b9cff\&currStreakLabel=8b9cff)" />
-
-\</div>
+</div>
 
 ## `$ contribution_graph`
 
-\<div align="center">
+<div align="center">
 
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=rasperrypy&bg_color=0d1117&color=c9d1d9&line=8b9cff&point=ffffff&area=true&hide_border=true)](https://github.com/rasperrypy)
 
-
-\</div>
+</div>
 
 ## `$ connect`
 
-\<div align="center">
+<div align="center">
 
+Interested in my projects? Explore my repositories, check out what I'm building, or get in touch through GitHub.
 
+[![Explore Repositories](https://img.shields.io/badge/Explore_Repositories-6366f1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rasperrypy?tab=repositories)
 
 ---
 
-\<sub>Built with curiosity. Driven by creativity. ☕\</sub>
+<sub>Designed & built with ~~curiosity~~ ChatGPT and Me</sub>
 
-\</div>
+<sub>© rasperrypy</sub>
+
+</div>
