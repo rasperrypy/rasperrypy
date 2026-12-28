@@ -1,6 +1,6 @@
  <div align="center">
 
-# rasperrypy
+# ./rasperrypy.sh
 
 ### Software Developer · Open Source Enthusiast · Another VibeCoder ig
 
@@ -125,5 +125,7 @@ Interested in my projects? Explore my repositories, check out what I'm building,
 <sub>Designed & built with ~~curiosity~~ ChatGPT and Me</sub>
 
 <sub>© rasperrypy</sub>
+<sub>another protogen ig</sub>
+
 
 </div>
